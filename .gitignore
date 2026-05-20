@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local app data and generated outputs
+tft_dc_data.sqlite3
+*.sqlite
+*.sqlite3
+selected_extracted_data.csv
+extracted_data.csv
+output/
+outputs/
+exports/
+TFT_Data/
+
+# Generated artifacts
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Local configuration
+.env
+.env.*
+*.local
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+*.spec
+
+# Editors and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+PySide6_Essentials>=6.7
+matplotlib>=3.8
+numpy>=1.26
+pandas>=2.0
