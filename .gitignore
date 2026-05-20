@@ -14,6 +14,7 @@ venv/
 env/
 
 # Local app data and generated outputs
+.git_broken_backup*/
 tft_dc_data.sqlite3
 *.sqlite
 *.sqlite3
@@ -47,3 +48,5 @@ dist/
 .vscode/
 .DS_Store
 Thumbs.db
+
+.git_broken_backup*/
